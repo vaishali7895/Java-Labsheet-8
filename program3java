@@ -1,0 +1,13 @@
+import java.util.*;
+
+public class program3 {
+    public static void main(String[] args) {
+        TreeSet<String> set = new TreeSet<>(Arrays.asList("Alpha", "Bravo", "Charlie", "Delta"));
+
+        Iterator<String> descIterator = set.descendingIterator();
+        System.out.println("Descending order:");
+        while (descIterator.hasNext()) {
+            System.out.println(descIterator.next());
+        }
+    }
+}
